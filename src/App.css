@@ -1,0 +1,14 @@
+body {
+  background: rgb(230, 223, 223);
+  /* overflow-y: scroll; */
+}
+
+.App {
+  overflow: auto;
+  font-family: "Lucida Sans";
+}
+.iframe-style {
+  flex: 1;
+  font-family: "Lucida Sans";
+  background-color: white;
+}
